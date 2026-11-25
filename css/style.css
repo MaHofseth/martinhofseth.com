@@ -268,7 +268,7 @@ a:hover > .arrow { transform: translateX(0.15em); }
 .about .row a { text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.35); text-underline-offset: 0.15em; }
 .about a:hover { text-decoration: underline; text-decoration-color: #fff; }
 .about .contact { padding-top: calc(3rem * var(--p)); border-top: 1px solid rgba(255, 255, 255, 0.18); margin-top: calc(3rem * var(--p)); }
-/* email + Instagram + LinkedIn share the right side and wrap instead of overlapping */
+/* email + Instagram + LinkedIn + GitHub share the right side and wrap instead of overlapping */
 .about .colophon { margin-top: calc(6rem * var(--p)); font-size: 1.4rem; line-height: 1.45; color: rgba(255, 255, 255, 0.55); }
 .about .colophon p { max-width: 60ch; }
 .about .colophon.privacy { margin-top: calc(3rem * var(--p)); }
