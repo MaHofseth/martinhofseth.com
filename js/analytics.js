@@ -2,7 +2,7 @@
 // default, so no cookies or local storage are set and no banner is needed.
 (function () {
   var id = "G-QG6H36GD0C";
-  if (!/(^|\.)martinhofseth\.com$/.test(location.hostname)) return;
+  if (!/(^|\.)(martinhofseth\.com|oslospor\.no)$/.test(location.hostname)) return;
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
