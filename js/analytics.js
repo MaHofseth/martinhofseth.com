@@ -1,25 +1,11 @@
-// Google Analytics 4 in cookieless mode: consent for storage is denied by
-// default, so no cookies or local storage are set and no banner is needed.
 (function () {
-  var id = "G-QG6H36GD0C";
+  // Public website ID from Umami Cloud's tracking code.
+  var websiteId = "b62a4613-7499-4157-a640-99d591df735c";
   if (!/(^|\.)(martinhofseth\.com|oslospor\.no)$/.test(location.hostname)) return;
 
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  window.gtag = gtag;
-
-  gtag("consent", "default", {
-    analytics_storage: "denied",
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied"
-  });
-  gtag("set", "ads_data_redaction", true);
-  gtag("js", new Date());
-  gtag("config", id, { allow_google_signals: false });
-
-  var s = document.createElement("script");
-  s.async = true;
-  s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
-  document.head.appendChild(s);
+  var script = document.createElement("script");
+  script.defer = true;
+  script.src = "https://cloud.umami.is/script.js";
+  script.dataset.websiteId = websiteId;
+  document.head.appendChild(script);
 })();
